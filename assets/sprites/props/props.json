@@ -1,0 +1,226 @@
+{
+ "brazier_gargoyle": {
+  "file": "prop_brazier_gargoyle.png",
+  "frames": 8,
+  "frame_w": 247,
+  "frame_h": 349,
+  "ppm": 170.0,
+  "kind": "floor",
+  "ref_px": 346.48,
+  "fps": 8,
+  "solid_radius": 0.52,
+  "height_m": 2.05,
+  "width_m": 1.45,
+  "light": {
+   "color": [
+    1.0,
+    0.62,
+    0.26
+   ],
+   "radius": 15.5,
+   "intensity": 1.55
+  }
+ },
+ "chandelier_iron": {
+  "file": "prop_chandelier_iron.png",
+  "frames": 4,
+  "frame_w": 366,
+  "frame_h": 373,
+  "ppm": 170.0,
+  "kind": "ceiling",
+  "ref_px": 8.26,
+  "fps": 8,
+  "solid_radius": 0.0,
+  "height_m": 2.19,
+  "width_m": 2.15,
+  "light": {
+   "color": [
+    1.0,
+    0.72,
+    0.36
+   ],
+   "radius": 16.5,
+   "intensity": 1.7
+  }
+ },
+ "torch_serpent": {
+  "file": "prop_torch_serpent.png",
+  "frames": 4,
+  "frame_w": 162,
+  "frame_h": 417,
+  "ppm": 170.0,
+  "kind": "floor",
+  "ref_px": 413.73,
+  "fps": 8,
+  "solid_radius": 0.35,
+  "height_m": 2.45,
+  "width_m": 0.95,
+  "light": {
+   "color": [
+    1.0,
+    0.62,
+    0.26
+   ],
+   "radius": 14.5,
+   "intensity": 1.35
+  }
+ },
+ "torch_wall": {
+  "file": "prop_torch_wall.png",
+  "frames": 4,
+  "frame_w": 123,
+  "frame_h": 238,
+  "ppm": 170.0,
+  "kind": "wall",
+  "ref_px": 166.42,
+  "fps": 8,
+  "solid_radius": 0.0,
+  "height_m": 1.4,
+  "width_m": 0.72,
+  "light": {
+   "color": [
+    1.0,
+    0.62,
+    0.26
+   ],
+   "radius": 12.5,
+   "intensity": 1.15
+  }
+ },
+ "censer_hanging": {
+  "file": "prop_censer_hanging.png",
+  "frames": 4,
+  "frame_w": 153,
+  "frame_h": 259,
+  "ppm": 170.0,
+  "kind": "ceiling",
+  "ref_px": 1.73,
+  "fps": 8,
+  "solid_radius": 0.0,
+  "height_m": 1.52,
+  "width_m": 0.9,
+  "light": {
+   "color": [
+    1.0,
+    0.5,
+    0.16
+   ],
+   "radius": 9.5,
+   "intensity": 0.85
+  }
+ },
+ "column_twisted": {
+  "file": "prop_column_twisted.png",
+  "frames": 1,
+  "frame_w": 247,
+  "frame_h": 621,
+  "ppm": 170.0,
+  "kind": "floor",
+  "ref_px": 616.1,
+  "fps": 0,
+  "solid_radius": 0.56,
+  "height_m": 3.65,
+  "width_m": 1.45,
+  "light": null
+ },
+ "barrel_banded": {
+  "file": "prop_barrel_banded.png",
+  "frames": 1,
+  "frame_w": 204,
+  "frame_h": 188,
+  "ppm": 170.0,
+  "kind": "floor",
+  "ref_px": 186.09,
+  "fps": 0,
+  "solid_radius": 0.46,
+  "height_m": 1.11,
+  "width_m": 1.2,
+  "light": null
+ },
+ "stalagmite_cluster": {
+  "file": "prop_stalagmite_cluster.png",
+  "frames": 1,
+  "frame_w": 289,
+  "frame_h": 434,
+  "ppm": 170.0,
+  "kind": "floor",
+  "ref_px": 431.86,
+  "fps": 0,
+  "solid_radius": 0.45,
+  "height_m": 2.55,
+  "width_m": 1.7,
+  "light": null
+ },
+ "stalactite_cluster": {
+  "file": "prop_stalactite_cluster.png",
+  "frames": 1,
+  "frame_w": 289,
+  "frame_h": 468,
+  "ppm": 170.0,
+  "kind": "ceiling",
+  "ref_px": 20.47,
+  "fps": 0,
+  "solid_radius": 0.0,
+  "height_m": 2.75,
+  "width_m": 1.7,
+  "light": null
+ },
+ "gargoyle_statue": {
+  "file": "prop_gargoyle_statue.png",
+  "frames": 1,
+  "frame_w": 281,
+  "frame_h": 405,
+  "ppm": 170.0,
+  "kind": "floor",
+  "ref_px": 401.92,
+  "fps": 0,
+  "solid_radius": 0.56,
+  "height_m": 2.38,
+  "width_m": 1.65,
+  "light": null
+ },
+ "iron_cage_skull": {
+  "file": "prop_iron_cage_skull.png",
+  "frames": 4,
+  "frame_w": 157,
+  "frame_h": 364,
+  "ppm": 170.0,
+  "kind": "ceiling",
+  "ref_px": 2.53,
+  "fps": 8,
+  "solid_radius": 0.0,
+  "height_m": 2.14,
+  "width_m": 0.92,
+  "light": {
+   "color": [
+    1.0,
+    0.42,
+    0.14
+   ],
+   "radius": 10.5,
+   "intensity": 0.95
+  }
+ },
+ "arcane_pedestal": {
+  "file": "prop_arcane_pedestal.png",
+  "frames": 4,
+  "frame_w": 196,
+  "frame_h": 366,
+  "ppm": 170.0,
+  "kind": "floor",
+  "ref_px": 363.3,
+  "fps": 8,
+  "solid_radius": 0.46,
+  "height_m": 2.15,
+  "width_m": 1.15,
+  "light": {
+   "color": [
+    0.26,
+    0.65,
+    1.0
+   ],
+   "radius": 15.0,
+   "intensity": 1.45
+  }
+ }
+}
